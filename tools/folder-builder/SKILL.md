@@ -42,7 +42,7 @@ Say this in plain words after the first question, in about two sentences.
 
 ## The public access toolkit
 
-Everything the author needs is free on the Ethical AI Tools page: https://tools.intentionaldata.org/ . Name it whenever a step needs something the author does not have yet. The page has:
+Everything the author needs is free on the Ethical AI Tools page: https://dominiquecharlie.github.io/Ethical-AI-Tools/ . Name it whenever a step needs something the author does not have yet. The page has:
 
 - An example of every file each tool writes, on the page for that tool.
 - Four tools that work in Claude, ChatGPT or any AI tool: Ethics (`values.md`), Voice (`voice-profile.md`), AI Use Policy (`community-facing-ai-use-policy.md` and `funder-facing-ai-use-policy.md`) and Leadership Commitment (`leadership-commitment.md`).
